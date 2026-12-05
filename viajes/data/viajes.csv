@@ -1940,3 +1940,4 @@ timestamp,tipo,moneda,ruta,neto,bruto,ganancia_clp,precio_compra,precio_venta,vo
 2026-12-04T21:49:19Z,lectura,,,,,,,,,
 2026-12-05T03:16:06Z,extranjero,CBK/USDT,gate->bitget,0.0137,0.16719,,0.1286,0.1501,13108,fee de retiro desconocido
 2026-12-05T03:16:06Z,lectura,,,,,,,,,
+2026-12-05T12:23:17Z,lectura,,,,,,,,,
