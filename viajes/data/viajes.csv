@@ -2027,3 +2027,5 @@ timestamp,tipo,moneda,ruta,neto,bruto,ganancia_clp,precio_compra,precio_venta,vo
 2026-12-31T00:48:17Z,extranjero,PROVE/USDT,gate->bitget,0.02942,0.02764,,0.11288,0.116,117894,fee de retiro desconocido
 2026-12-31T00:48:17Z,lectura,,,,,,,,,
 2026-12-31T07:36:40Z,lectura,,,,,,,,,
+2026-12-31T15:44:47Z,extranjero,MINA/USDT,gate->bitget,0.01728,0.02408,,0.04277,0.0438,312456,fee de retiro desconocido
+2026-12-31T15:44:47Z,lectura,,,,,,,,,
